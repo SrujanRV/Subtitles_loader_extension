@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Subtitle Loader</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Subtitle Loader</h1>
+
+      <label class="field">
+        <span>Subtitle file (.srt / .vtt)</span>
+        <input id="file" type="file" accept=".srt,.vtt,text/plain" />
+      </label>
+
+      <div class="row">
+        <label class="field">
+          <span>Language</span>
+          <input id="lang" type="text" value="en" maxlength="10" />
+        </label>
+
+        <label class="field">
+          <span>Offset (seconds)</span>
+          <input id="offset" type="number" value="0" step="0.1" />
+        </label>
+      </div>
+
+      <div class="buttons">
+        <button id="load" type="button">Load subtitles</button>
+        <button id="remove" type="button" class="secondary">Remove</button>
+      </div>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

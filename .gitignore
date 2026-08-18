@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Editor settings
+.vscode/
+
+# Packaging / exports
+*.zip
+
+# Node (if added later)
+node_modules/
